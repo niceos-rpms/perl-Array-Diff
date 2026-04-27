@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Array-Diff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Array-Diff",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Array-Diff"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:0.09-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0303fc30cbd2ce339a6b4c28ad5cf70464b03223e7aeac89729bde9d9244f5b5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f3d77dbf2c16358d389aea3e76391ea40fb9202e29f45aede561a48332f9b148"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Array-Diff@0.09-1?epoch=1",
+      "type": "library",
+      "version": "0.09-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8006392e9861e741537c2bbc9116c8e42b962f2e07e8d641a2ff6a11c6445077"
+        }
+      ],
+      "name": "Array-Diff-0.09.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Array/Array-Diff-0.09.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Array-Diff-0.09.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Array-Diff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Array-Diff",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Array-Diff"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:0.09-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0303fc30cbd2ce339a6b4c28ad5cf70464b03223e7aeac89729bde9d9244f5b5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f3d77dbf2c16358d389aea3e76391ea40fb9202e29f45aede561a48332f9b148"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Array-Diff@0.09-1?epoch=1",
+      "type": "library",
+      "version": "0.09-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

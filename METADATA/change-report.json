@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-Array-Diff",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "evr": {
+        "changed": false,
+        "new": "1:0.09-1",
+        "old": "1:0.09-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-Array-Diff",
+        "old": "perl-Array-Diff"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.09",
+        "old": "0.09"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "Array-Diff-0.09.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "0303fc30cbd2ce339a6b4c28ad5cf70464b03223e7aeac89729bde9d9244f5b5",
+      "exists_in_core": true,
+      "new_sha256": "0303fc30cbd2ce339a6b4c28ad5cf70464b03223e7aeac89729bde9d9244f5b5",
+      "old_lock_sha256": "0303fc30cbd2ce339a6b4c28ad5cf70464b03223e7aeac89729bde9d9244f5b5"
+    },
+    "spec_file": "perl-Array-Diff.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-Array-Diff",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Array-Diff-0.09.tar.gz",
+      "gost12": "3a1f26b03b850ca36d3bb2fa6de1eb3d876b5daffceb7e7bd3588ee8f53d3908",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Array-Diff-0.09.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Array/Array-Diff-0.09.tar.gz",
+      "sha256": "8006392e9861e741537c2bbc9116c8e42b962f2e07e8d641a2ff6a11c6445077",
+      "size": 11335,
+      "token": "https://cpan.metacpan.org/modules/by-module/Array/Array-Diff-0.09.tar.gz",
+      "wanted": "Array-Diff-0.09.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Array-Diff",
+    "dir_policy": "spec-basename",
+    "epoch": "1",
+    "evr": "1:0.09-1",
+    "name": "perl-Array-Diff",
+    "release": "1",
+    "version": "0.09"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Array-Diff.spec",
+    "gost12": "05efb8cd620c958265acb50723e4e8a0c2f86a20002233a43a7f8b7ffc550915",
+    "preprocessed_sha256": "3597a1a5953d22e8837fae63acb82a2cf6883f41199143fd25f43ae10d732542",
+    "sha256": "0303fc30cbd2ce339a6b4c28ad5cf70464b03223e7aeac89729bde9d9244f5b5"
+  }
+}
